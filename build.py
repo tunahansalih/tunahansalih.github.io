@@ -38,7 +38,7 @@ def render_profile_card(profile):
       alt="{profile['name']} portrait">
   </div>
 
-  <h3 class="academic-author-name profile-card__name">{profile['name']}</h3>
+  <p class="academic-author-name profile-card__name">{profile['name']}</p>
   <p class="profile-card__role">{profile['role']}</p>
   <p class="profile-card__affiliation">{profile['affiliation']}</p>
 
@@ -67,7 +67,7 @@ def render_sidebar_news(news_items, count=3):
 
     list_str = "\n".join(items_html)
     return f"""<section class="sidebar-news" aria-label="Recent news">
-  <h3 class="sidebar-news__title">Recent news</h3>
+  <h2 class="sidebar-news__title">Recent news</h2>
   <ul class="sidebar-news__list">
 {list_str}
   </ul>
@@ -87,9 +87,9 @@ def render_featured_publications(publications):
 
         links_html = ""
         if pub.get("links"):
-            link_tags = [f'<a href="{url}" target="_blank" rel="noopener">{name}</a>' for name, url in pub["links"].items()]
+            link_tags = [f'<a href="{url}" class="pub-btn" target="_blank" rel="noopener">{name}</a>' for name, url in pub["links"].items()]
             links_html = f"""
-            <div class="featured-pub-links">
+            <div class="pub-actions">
               {" ".join(link_tags)}
             </div>"""
 
@@ -186,11 +186,11 @@ def render_resume_publications(publications):
         if pub.get("links"):
             for name, url in pub["links"].items():
                 links_parts.append(f'<a href="{url}">{name}</a>')
-        links_str = f"\n{' &middot; '.join(links_parts)}" if links_parts else ""
+        links_str = f"<br />\n{' &middot; '.join(links_parts)}" if links_parts else ""
 
-        blocks.append(f"""<p><code>{pub['year']}</code>
-<strong>{pub['title']}</strong>
-{pub['authors']}
+        blocks.append(f"""<p><code>{pub['year']}</code><br />
+<strong>{pub['title']}</strong><br />
+{pub['authors']}<br />
 <em>{pub['venue']}</em>{links_str}</p>""")
 
     return "\n\n".join(blocks)
@@ -203,7 +203,7 @@ def render_news_timeline(news_items):
 
     timeline_blocks = []
     for year in sorted(by_year.keys(), reverse=True):
-        timeline_blocks.append(f'      <h3 class="timeline-year">{year}</h3>\n')
+        timeline_blocks.append(f'      <h2 class="pub-year-heading">{year}</h2>\n')
         for item in by_year[year]:
             links_html = ""
             if item.get("links"):
