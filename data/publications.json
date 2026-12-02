@@ -13,7 +13,7 @@
     },
     "bibtex": "@article{meral2026rl,\n  title={RL Post-Training in Diffusion Transformers Is Activation Steering},\n  author={Meral, Tuna Han Salih and Oktay, Kaan and Helbling, Alec and Kara, Atakan and Chau, Duen Horng and Yanardag, Pinar},\n  journal={arXiv preprint arXiv:2611.26627},\n  year={2026}\n}",
     "selected": true,
-    "image": "/images/publications/rl-is-steering.png"
+    "image": "/images/publications/rl-is-steering.jpg"
   },
   {
     "id": "pub-1",
@@ -29,7 +29,7 @@
     },
     "bibtex": "@article{meral2026aligning,\n  title={Aligning Latent Geometry for Spherical Flow Matching in Image Generation},\n  author={Meral, Tuna Han Salih and Oktay, Kaan and Yesiltepe, Hidir and Akan, Adil Kaan and Yanardag, Pinar},\n  journal={arXiv preprint arXiv:2605.15193},\n  year={2026}\n}",
     "selected": true,
-    "image": "/images/publications/aligning-latent-geometry.png"
+    "image": "/images/publications/aligning-latent-geometry.jpg"
   },
   {
     "id": "pub-2",
@@ -45,7 +45,7 @@
     },
     "bibtex": "@inproceedings{yesiltepe2026videomla,\n  title={VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion},\n  author={Yesiltepe, Hidir and Hu, Jiazhen and Meral, Tuna Han Salih and Akan, Adil Kaan and Oktay, Kaan and Eldardiry, Hoda and Yanardag, Pinar},\n  booktitle={Advances in Neural Information Processing Systems},\n  year={2026}\n}",
     "selected": true,
-    "image": "/images/publications/videomla.png"
+    "image": "/images/publications/videomla.jpg"
   },
   {
     "id": "pub-3",
@@ -61,7 +61,7 @@
     },
     "bibtex": "@inproceedings{yesiltepe2026infinityrope,\n  title={Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges from Autoregressive Self-Rollout},\n  author={Yesiltepe, Hidir and Meral, Tuna Han Salih and Akan, Adil Kaan and Oktay, Kaan and Yanardag, Pinar},\n  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  year={2026}\n}",
     "selected": true,
-    "image": "/images/publications/infinity-rope.png"
+    "image": "/images/publications/infinity-rope.jpg"
   },
   {
     "id": "pub-7",
@@ -77,7 +77,7 @@
     },
     "bibtex": "@inproceedings{meral2026motionflow,\n  title={MotionFlow: Attention-Driven Motion Transfer in Video Diffusion Models},\n  author={Meral, Tuna Han Salih and Yesiltepe, Hidir and Dunlop, Connor and Yanardag, Pinar},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  year={2026}\n}",
     "selected": true,
-    "image": "/images/publications/motionflow.png"
+    "image": "/images/publications/motionflow.jpg"
   },
   {
     "id": "pub-4",
@@ -94,7 +94,7 @@
     },
     "bibtex": "@inproceedings{helbling2025conceptattention,\n  title={ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features},\n  author={Helbling, Alec and Meral, Tuna Han Salih and Hoover, Benjamin and Yanardag, Pinar and Chau, Duen Horng},\n  booktitle={International Conference on Machine Learning},\n  year={2025}\n}",
     "selected": true,
-    "image": "/images/publications/conceptattention.png"
+    "image": "/images/publications/conceptattention.jpg"
   },
   {
     "id": "pub-10",
@@ -111,7 +111,7 @@
     },
     "bibtex": "@inproceedings{meral2025clora,\n  title={CLoRA: A Contrastive Approach to Compose Multiple LoRA Models},\n  author={Meral, Tuna Han Salih and Simsar, Enis and Tombari, Federico and Yanardag, Pinar},\n  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},\n  year={2025}\n}",
     "selected": true,
-    "image": "/images/publications/clora.png"
+    "image": "/images/publications/clora.jpg"
   },
   {
     "id": "pub-5",
@@ -124,7 +124,7 @@
     "links": {},
     "bibtex": "",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/steerclr.jpg"
   },
   {
     "id": "pub-6",
@@ -139,7 +139,7 @@
     },
     "bibtex": "",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/mithril.jpg"
   },
   {
     "id": "pub-8",
@@ -156,7 +156,7 @@
     },
     "bibtex": "@article{yesiltepe2024motionshop,\n  title={MotionShop: Zero-Shot Motion Transfer in Video Diffusion Models with Mixture of Score Guidance},\n  author={Yesiltepe, Hidir and Meral, Tuna Han Salih and Dunlop, Connor and Yanardag, Pinar},\n  journal={arXiv preprint arXiv:2412.05355},\n  year={2024}\n}",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/motionshop.jpg"
   },
   {
     "id": "pub-9",
@@ -171,7 +171,7 @@
     },
     "bibtex": "@article{bicici2024conditional,\n  title={Conditional Information Gain Trellis},\n  author={Bicici, Ufuk Can and Meral, Tuna Han Salih and Akarun, Lale},\n  journal={Pattern Recognition Letters},\n  volume={184},\n  pages={212--218},\n  year={2024},\n  publisher={Elsevier}\n}",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/cigt.jpg"
   },
   {
     "id": "pub-11",
@@ -188,7 +188,7 @@
     },
     "bibtex": "@inproceedings{meral2024conform,\n  title={CONFORM: Contrast is All You Need for High-Fidelity Text-to-Image Diffusion Models},\n  author={Meral, Tuna Han Salih and Simsar, Enis and Tombari, Federico and Yanardag, Pinar},\n  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  pages={9005--9014},\n  year={2024}\n}",
     "selected": true,
-    "image": "/images/publications/conform.png"
+    "image": "/images/publications/conform.jpg"
   },
   {
     "id": "pub-12",
@@ -201,7 +201,7 @@
     "links": {},
     "bibtex": "",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/routing-thesis.jpg"
   },
   {
     "id": "pub-13",
@@ -214,7 +214,7 @@
     "links": {},
     "bibtex": "",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/burst.jpg"
   },
   {
     "id": "pub-14",
@@ -227,6 +227,6 @@
     "links": {},
     "bibtex": "",
     "selected": false,
-    "image": ""
+    "image": "/images/publications/privacy-intersection.jpg"
   }
 ]
