@@ -740,7 +740,7 @@ article.page ol {
 .job-market-callout__headline {
   margin: 0 0 0.5rem;
   font-family: var(--font-sans);
-  font-size: 1.18rem;
+  font-size: 1.04rem;
   font-weight: 700;
   line-height: 1.35;
   color: var(--accent);
@@ -750,7 +750,7 @@ article.page ol {
 
 .job-market-callout__body {
   margin: 0 0 0.75rem;
-  font-size: 0.98rem;
+  font-size: 0.93rem;
   line-height: 1.58;
   color: var(--ink);
 }
@@ -761,7 +761,7 @@ article.page ol {
 }
 
 .job-market-callout__links {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
 .job-market-callout__link {
