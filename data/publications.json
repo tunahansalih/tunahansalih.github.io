@@ -40,7 +40,8 @@
     "description": "Introduces Multi-Head Latent Attention for autoregressive video diffusion to reduce KV-cache memory by 92.7% through shared low-rank representations on minute-scale long-horizon generation.",
     "link": "https://arxiv.org/abs/2605.30351",
     "links": {
-      "Paper": "https://arxiv.org/abs/2605.30351"
+      "Paper": "https://arxiv.org/abs/2605.30351",
+      "Project Page": "https://videomla.github.io"
     },
     "bibtex": "@inproceedings{yesiltepe2026videomla,\n  title={VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion},\n  author={Yesiltepe, Hidir and Hu, Jiazhen and Meral, Tuna Han Salih and Akan, Adil Kaan and Oktay, Kaan and Eldardiry, Hoda and Yanardag, Pinar},\n  booktitle={Advances in Neural Information Processing Systems},\n  year={2026}\n}",
     "selected": true,
