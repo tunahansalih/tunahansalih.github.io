@@ -31,6 +31,7 @@
     "date": "Sep 2026",
     "year": 2026,
     "type": "milestone",
+    "sidebar": false,
     "content": "I am officially on the job market! Completing my Ph.D. in Spring 2027 and actively seeking full-time Research Scientist/Engineer roles in generative AI, video and image generation, and foundation models.",
     "links": [
       {
@@ -103,7 +104,7 @@
     "date": "Dec 2025",
     "year": 2025,
     "type": "milestone",
-    "content": "The CVPR 2026 Personalization in Generative AI (P13N) workshop proposal was accepted in December. This is the second workshop edition.",
+    "content": "The CVPR 2026 Personalization in Generative AI (P13N) workshop proposal was accepted. This is the second workshop edition.",
     "links": [
       {
         "text": "Website",
@@ -194,7 +195,7 @@
   {
     "date": "May 2025",
     "year": 2025,
-    "type": "milestone",
+    "type": "internship",
     "content": "Started at Amazon AGI Foundations as an Applied Scientist Intern in San Francisco, working on video foundation models.",
     "links": []
   },
@@ -206,7 +207,7 @@
     "links": [
       {
         "text": "Paper",
-        "url": "https://arxiv.org/pdf/2502.04320"
+        "url": "https://arxiv.org/abs/2502.04320"
       }
     ]
   },
@@ -218,7 +219,7 @@
     "links": [
       {
         "text": "Paper",
-        "url": "https://arxiv.org/pdf/2502.04320"
+        "url": "https://arxiv.org/abs/2502.04320"
       }
     ]
   },
@@ -242,7 +243,7 @@
     "links": [
       {
         "text": "Paper",
-        "url": "https://arxiv.org/pdf/2502.04320"
+        "url": "https://arxiv.org/abs/2502.04320"
       }
     ]
   },
@@ -335,7 +336,7 @@
     "links": [
       {
         "text": "Code",
-        "url": "https://github.com/tunahansalih/CONFORM"
+        "url": "https://github.com/gemlab-vt/CONFORM"
       },
       {
         "text": "Project Page",

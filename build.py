@@ -20,6 +20,9 @@ def load_json(filename):
     with open(DATA_DIR / filename, "r", encoding="utf-8") as f:
         return json.load(f)
 
+def new_tab(url):
+    return "" if url.startswith("/") else ' target="_blank" rel="noopener"'
+
 def render_profile_card(profile):
     social_html = []
     for s in profile.get("social", []):
@@ -46,10 +49,10 @@ def render_profile_card(profile):
 
 def render_sidebar_news(news_items, count=3):
     items_html = []
-    for item in news_items[:count]:
+    for item in [n for n in news_items if n.get("sidebar", True)][:count]:
         links_html = ""
         if item.get("links"):
-            link_tags = [f'<a href="{l["url"]}" class="sidebar-news__link" target="_blank" rel="noopener">[{l["text"]}]</a>' for l in item["links"]]
+            link_tags = [f'<a href="{l["url"]}" class="sidebar-news__link"{new_tab(l["url"])}>[{l["text"]}]</a>' for l in item["links"]]
             links_html = f"""
             <span class="sidebar-news__links">
               {" ".join(link_tags)}
@@ -105,8 +108,8 @@ def render_featured_publications(publications):
           <h3>
             <a href="{link}" target="_blank" rel="noopener">{pub['title']}</a>
           </h3>
-          <p class="featured-pub-venue">
-            {pub['venue']} &middot; {pub['year']}
+          <p class="pub-venue-tags">
+            {render_venue_tags(pub['venue'])}{'' if str(pub['year']) in pub['venue'] else f' <span class="venue-tag venue-tag--plain">{pub["year"]}</span>'}
           </p>
           <p class="featured-pub-authors">{pub['authors']}</p>{equal_note}
 {links_html}
@@ -156,11 +159,12 @@ def render_all_publications(publications):
             figure_html, mod = "", " pub-card--no-image"
             if pub.get("image"):
                 mod = ""
+                tag, href = ("a", f' href="{link}" target="_blank" rel="noopener"') if link else ("div", "")
                 figure_html = f"""
         <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="{link or '#'}" target="_blank" rel="noopener">
+          <{tag} class="featured-pub-image-frame"{href}>
             <img src="{pub['image']}" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="{pub['title']}" />
-          </a>
+          </{tag}>
         </figure>"""
 
             cards.append(f"""      <article class="featured-pub-card pub-card{mod}">{figure_html}
@@ -203,7 +207,7 @@ def render_news_timeline(news_items):
         for item in by_year[year]:
             links_html = ""
             if item.get("links"):
-                link_tags = [f'<a href="{l["url"]}" class="timeline-link" target="_blank" rel="noopener">{l["text"]}</a>' for l in item["links"]]
+                link_tags = [f'<a href="{l["url"]}" class="timeline-link"{new_tab(l["url"])}>{l["text"]}</a>' for l in item["links"]]
                 links_html = f"""
             <div class="timeline-links">
               {" ".join(link_tags)}

@@ -102,7 +102,7 @@
     "year": 2025,
     "venue": "ICCV 2025 (Highlight)",
     "authors": "<strong>Tuna Han Salih Meral</strong><sup>*</sup>, Enis Simsar<sup>*</sup>, Federico Tombari, Pinar Yanardag",
-    "description": "CLoRA composes multiple concept and style LoRAs at test time using a contrastive objective. <sup>*</sup> denotes equal contribution.",
+    "description": "CLoRA composes multiple concept and style LoRAs at test time using a contrastive objective.",
     "link": "https://arxiv.org/abs/2403.19776",
     "links": {
       "Paper": "https://arxiv.org/abs/2403.19776",

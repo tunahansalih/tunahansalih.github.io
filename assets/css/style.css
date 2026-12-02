@@ -1,5 +1,5 @@
 :root {
-  --paper: #fbfaf7;
+  --paper: #ffffff;
   --paper-strong: #ffffff;
   --surface: #ffffff;
   --surface-alt: #f7f6f2;
@@ -16,7 +16,7 @@
   --code-line: #d8e0ea;
   --code-ink: #1b2b40;
   --content-max: 820px;
-  --font-sans: Arial, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   --shadow: none;
   --shadow-soft: none;
@@ -40,7 +40,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.64;
 }
 
@@ -163,11 +163,6 @@ a:focus {
   text-decoration: none;
 }
 
-.header-separator {
-  height: 1px;
-  background: var(--line);
-}
-
 #main {
   --sidebar-width: 280px;
   max-width: 1160px;
@@ -191,6 +186,13 @@ a:focus {
   max-height: calc(100vh - 6.5rem);
   overflow-y: auto;
   scrollbar-width: thin;
+}
+
+/* With news the sidebar is taller than the window: let it scroll with the page. */
+.article-author-side:has(.sidebar-news) {
+  position: static;
+  max-height: none;
+  overflow: visible;
 }
 
 article.page,
@@ -566,7 +568,7 @@ article.page ol {
 
 .profile-card__social {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.45rem;
 }
 
@@ -1010,9 +1012,8 @@ article.page ol {
   width: 100%;
   aspect-ratio: 16 / 10;
   min-height: 0;
-  padding: 0.2rem;
-  border: 1px solid var(--line);
-  background: var(--surface);
+  border: 0;
+  background: var(--paper); /* figure backgrounds are this color */
   text-decoration: none;
   overflow: hidden;
 }
@@ -1409,6 +1410,13 @@ article.page ol {
   color: var(--ink-muted);
 }
 
+.footer-wrap footer {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  font-size: 0.86rem;
+}
+
 article.page,
 .article-wrap,
 .home-hero,
@@ -1500,13 +1508,53 @@ article.page,
   }
 
   #main {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
     padding: 1.15rem 1rem 2rem;
   }
 
+  /* Unwrap the sidebar so the news can sit below the main content. */
   .article-author-side {
-    position: static;
-    margin-bottom: 1rem;
+    display: contents;
+  }
+
+  .sidebar-news {
+    order: 1;
+  }
+
+  .profile-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.9rem;
+    align-content: start;
+    text-align: left;
+  }
+
+  .profile-card__photo-wrap {
+    grid-row: span 3;
+    align-self: center;
+    margin: 0;
+  }
+
+  .profile-card__photo {
+    width: 88px;
+    height: 88px;
+  }
+
+  .profile-card__name {
+    align-self: end;
+    font-size: 1.45rem;
+  }
+
+  .profile-card__affiliation {
+    margin-bottom: 0;
+  }
+
+  .profile-card__social {
+    grid-column: 1 / -1;
+    margin-top: 0.8rem;
   }
 
   article.page {
