@@ -115,48 +115,65 @@ def render_featured_publications(publications):
 
     return "\n".join(cards)
 
+NON_PEER_REVIEWED = ("preprint", "under review", "workshop", "thesis")
+
+def render_venue_tags(venue):
+    # "ICML 2025 (Oral)" -> venue tag + award tag; other parentheticals (e.g. "Main Technical Track") are dropped.
+    m = re.match(r"^(.*?)\s*\((.*)\)\s*$", venue)
+    base, extra = (m.group(1), m.group(2)) if m else (venue, "")
+    kind = "plain" if any(w in base.lower() for w in NON_PEER_REVIEWED) else "peer"
+    tags = f'<span class="venue-tag venue-tag--{kind}">{base}</span>'
+    if extra in ("Oral", "Highlight"):
+        tags += f' <span class="venue-tag venue-tag--award">{extra}</span>'
+    return tags
+
 def render_all_publications(publications):
-    entries = []
+    sections = []
+    years = []
     for pub in publications:
-        link = pub.get("link") or (next(iter(pub["links"].values())) if pub.get("links") else "#")
+        if pub["year"] not in years:
+            years.append(pub["year"])
 
-        title_html = f'<a href="{link}" target="_blank" rel="noopener">{pub["title"]}</a>' if link else pub["title"]
+    for year in years:
+        cards = []
+        for pub in (p for p in publications if p["year"] == year):
+            link = pub.get("link") or (next(iter(pub["links"].values())) if pub.get("links") else "")
+            title_html = f'<a href="{link}" target="_blank" rel="noopener">{pub["title"]}</a>' if link else pub["title"]
+            desc_html = f'\n          <p class="featured-pub-desc">{pub["description"]}</p>' if pub.get("description") else ""
+            equal_note = '\n          <p class="featured-pub-note"><sup>*</sup> denotes equal contribution.</p>' if "<sup>*</sup>" in pub["authors"] else ""
 
-        desc_html = f'<p class="publication-description-academic">{pub["description"]}</p>' if pub.get("description") else ""
-
-        links_html = ""
-        if pub.get("links"):
-            link_tags = [f'<a href="{url}" class="academic-link" target="_blank" rel="noopener">{name}</a>' for name, url in pub["links"].items()]
-            links_html = f"""
-          <div class="publication-links-academic">
-            {" ".join(link_tags)}
-          </div>"""
-
-        bibtex_html = ""
-        if pub.get("bibtex"):
-            bibtex_html = f"""
-          <div class="citation-actions">
-            <button type="button" class="academic-link citation-toggle" onclick="toggleCitation('{pub['id']}')">BibTeX</button>
-            <button type="button" class="academic-link copy-citation" onclick="copyCitation('{pub['id']}', this)">Copy BibTeX</button>
-          </div>
-
+            buttons = [f'<a href="{url}" class="pub-btn" target="_blank" rel="noopener">{name}</a>' for name, url in pub.get("links", {}).items()]
+            cite_html = ""
+            if pub.get("bibtex"):
+                buttons.append(f'<button type="button" class="pub-btn" aria-expanded="false" aria-controls="{pub["id"]}" onclick="toggleCitation(\'{pub["id"]}\', this)">Cite</button>')
+                cite_html = f"""
           <div id="{pub['id']}" class="citation-text-academic" hidden="">
+            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('{pub['id']}', this)">Copy</button>
             <pre>{pub['bibtex']}</pre>
           </div>"""
+            actions_html = f'\n          <div class="pub-actions">{" ".join(buttons)}</div>' if buttons else ""
 
-        entries.append(f"""      <article class="academic-publication">
-        <h3 class="publication-title-academic">
-          <span class="publication-year">{pub['year']}</span>
-          {title_html}
-        </h3>
-        <p class="publication-venue-academic">{pub['venue']}</p>
-        <p class="publication-authors-academic">{pub['authors']}</p>
-        {desc_html}
-{links_html}
-{bibtex_html}
+            figure_html, mod = "", " pub-card--no-image"
+            if pub.get("image"):
+                mod = ""
+                figure_html = f"""
+        <figure class="featured-pub-image">
+          <a class="featured-pub-image-frame" href="{link or '#'}" target="_blank" rel="noopener">
+            <img src="{pub['image']}" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="{pub['title']}" />
+          </a>
+        </figure>"""
+
+            cards.append(f"""      <article class="featured-pub-card pub-card{mod}">{figure_html}
+        <div class="featured-pub-content">
+          <h3>{title_html}</h3>
+          <p class="pub-venue-tags">{render_venue_tags(pub['venue'])}</p>
+          <p class="featured-pub-authors">{pub['authors']}</p>{equal_note}{desc_html}{actions_html}{cite_html}
+        </div>
       </article>""")
 
-    return "\n".join(entries)
+        sections.append(f'    <h2 class="pub-year-heading">{year}</h2>\n' + "\n".join(cards))
+
+    return "\n".join(sections)
 
 def render_resume_publications(publications):
     blocks = []
