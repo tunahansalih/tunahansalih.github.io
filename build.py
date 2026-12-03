@@ -176,6 +176,8 @@ def build():
         html = html.replace("{{page_url}}", p["page_url"])
         html = html.replace("{{page_header}}", p["page_header"])
         html = html.replace("{{content}}", page_body)
+        # Home already shows the name as its heading.
+        html = html.replace("{{brand}}", "" if p["current_nav"] == "home" else '<a class="brand" href="/">Tuna Meral</a>')
         html = html.replace("{{resume_pdf}}", profile.get("resume_pdf", "#"))
 
         # Active nav classes
