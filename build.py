@@ -200,6 +200,13 @@ def build():
         (d / "resume").mkdir(exist_ok=True)
         (d / "resume" / "index.html").write_text(redirect, encoding="utf-8")
 
+    urls = "".join(f"  <url><loc>https://tmeral.com{p['page_url']}</loc></url>\n" for p in pages if p["page_url"] != "/404.html")
+    sitemap = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n'
+    robots = "User-agent: *\nAllow: /\n\nSitemap: https://tmeral.com/sitemap.xml\n"
+    for d in (ROOT_DIR, SITE_DIR):
+        (d / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+        (d / "robots.txt").write_text(robots, encoding="utf-8")
+
     # Copy static assets into _site
     for item in ["assets", "images"]:
         src = ROOT_DIR / item
