@@ -187,7 +187,7 @@
       "Code": "https://github.com/gemlab-vt/CONFORM"
     },
     "bibtex": "@inproceedings{meral2024conform,\n  title={CONFORM: Contrast is All You Need for High-Fidelity Text-to-Image Diffusion Models},\n  author={Meral, Tuna Han Salih and Simsar, Enis and Tombari, Federico and Yanardag, Pinar},\n  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},\n  pages={9005--9014},\n  year={2024}\n}",
-    "selected": false,
+    "selected": true,
     "image": "/images/publications/conform.jpg"
   },
   {

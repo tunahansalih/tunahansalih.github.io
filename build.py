@@ -21,7 +21,8 @@ def load_json(filename):
         return json.load(f)
 
 def new_tab(url):
-    return "" if url.startswith("/") else ' target="_blank" rel="noopener"'
+    # mailto: links in a new tab leave a stray blank tab in some browsers.
+    return ' target="_blank" rel="noopener"' if url.startswith("http") else ""
 
 def render_social_links(profile):
     return " ".join(f'<a href="{s["url"]}"{new_tab(s["url"])}>{s["name"]}</a>' for s in profile.get("social", []))
