@@ -1,19 +1,16 @@
-<h1 class="visually-hidden">Tuna Meral</h1>
-
-<section class="job-market-callout" aria-label="Job market announcement">
-  <h2 class="job-market-callout__headline">On the Job Market: Research Scientist / Engineer Roles</h2>
-  <p class="job-market-callout__body">
-    <strong>6 years</strong> as a machine learning engineer building production systems before my Ph.D., plus research internships at <strong>Waymo, Amazon AGI, and Adobe Firefly</strong>.<br>
-    Graduating May 2027. Seeking full-time Research Scientist / Engineer roles in generative AI.
-  </p>
-  <div class="job-market-callout__links">
-    <a href="/resume/" class="job-market-callout__link"><strong>Resume &rarr;</strong></a>
-    <span class="job-market-callout__sep">&bull;</span>
-    <a href="{{resume_pdf}}" class="job-market-callout__link" target="_blank" rel="noopener">Download CV (PDF)</a>
-    <span class="job-market-callout__sep">&bull;</span>
-    <a href="mailto:mail@tmeral.com" class="job-market-callout__link">mail@tmeral.com</a>
-    <span class="job-market-callout__sep">&bull;</span>
-    <a href="https://scholar.google.com/citations?user=5ZAhf5IAAAAJ" class="job-market-callout__link" target="_blank" rel="noopener">Google Scholar</a>
+<section class="home-intro">
+  <img src="/images/bio-avatar.jpg" class="home-intro__photo" alt="Tuna Meral portrait">
+  <div>
+    <h1>Tuna Meral</h1>
+    <p>Ph.D. Candidate, Computer Science, Virginia Tech</p>
+  </div>
+  <div class="home-intro__body">
+    <p class="home-intro__job"><strong>On the job market: Research Scientist / Engineer.</strong> Graduating May 2027. 6 years as a machine learning engineer, plus research internships at Waymo, Amazon AGI, and Adobe Firefly.</p>
+    <div class="pub-actions">
+      <a href="{{resume_pdf}}" class="pub-btn pub-btn--primary" target="_blank" rel="noopener">Download CV</a>
+      <a href="/resume/" class="pub-btn">Resume</a>
+    </div>
+    <p class="home-intro__social">{{social_links}}</p>
   </div>
 </section>
 
@@ -30,13 +27,16 @@
   </p>
 </div>
 
-<section class="featured-publications">
+<section>
   <h2>Selected research</h2>
-  <div class="featured-pubs-grid">
-    {{featured_publications}}
-  </div>
+{{featured_publications}}
+  <p class="pub-actions"><a href="/publications/" class="pub-btn">All publications</a></p>
+</section>
 
-  <p class="view-all-pubs">
-    <a href="/publications/" class="view-all-link">View all publications</a>
-  </p>
+<section>
+  <h2>Recent news</h2>
+  <ul class="home-news">
+{{home_news}}
+  </ul>
+  <p><a href="/news/" class="view-all-link">All news &rarr;</a></p>
 </section>

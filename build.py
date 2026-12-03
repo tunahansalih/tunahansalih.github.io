@@ -47,75 +47,34 @@ def render_profile_card(profile):
   </div>
 </aside>"""
 
-def render_sidebar_news(news_items, count=3):
-    items_html = []
+def render_home_news(news_items, count=4):
+    rows = []
     for item in [n for n in news_items if n.get("sidebar", True)][:count]:
-        links_html = ""
-        if item.get("links"):
-            link_tags = [f'<a href="{l["url"]}" class="sidebar-news__link"{new_tab(l["url"])}>[{l["text"]}]</a>' for l in item["links"]]
-            links_html = f"""
-            <span class="sidebar-news__links">
-              {" ".join(link_tags)}
-            </span>"""
+        links = " ".join(f'<a href="{l["url"]}"{new_tab(l["url"])}>{l["text"]}</a>' for l in item.get("links", []))
+        rows.append(f"""    <li><time>{item['date']}</time><span>{item['content']} {links}</span></li>""")
+    return "\n".join(rows)
 
-        items_html.append(f"""      <li class="sidebar-news__item">
-        <time class="sidebar-news__date">{item['date']}</time>
-        <div class="sidebar-news__body">
-          {item['content']}{links_html}
-        </div>
-      </li>""")
-
-    list_str = "\n".join(items_html)
-    return f"""<section class="sidebar-news" aria-label="Recent news">
-  <h2 class="sidebar-news__title">Recent news</h2>
-  <ul class="sidebar-news__list">
-{list_str}
-  </ul>
-  <p class="sidebar-news__more">
-    <a href="/news/">All news &rarr;</a>
-  </p>
-</section>"""
+def render_social_links(profile):
+    return " ".join(f'<a href="{s["url"]}"{new_tab(s["url"])}>{s["name"]}</a>' for s in profile.get("social", []))
 
 def render_featured_publications(publications):
     cards = []
-    for pub in publications:
-        if not pub.get("selected"):
-            continue
-
-        link = pub.get("link") or (next(iter(pub["links"].values())) if pub.get("links") else "#")
-        img_src = pub.get("image", "")
-
-        links_html = ""
-        if pub.get("links"):
-            link_tags = [f'<a href="{url}" class="pub-btn" target="_blank" rel="noopener">{name}</a>' for name, url in pub["links"].items()]
-            links_html = f"""
-            <div class="pub-actions">
-              {" ".join(link_tags)}
-            </div>"""
-
-        equal_note = ""
-        if "<sup>*</sup>" in pub["authors"]:
-            equal_note = '\n          <p class="featured-pub-note"><sup>*</sup> denotes equal contribution.</p>'
-
-        cards.append(f"""      <article class="featured-pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="{link}" target="_blank" rel="noopener">
-            <img src="{img_src}" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="{pub['title']}" />
-          </a>
-        </figure>
-
-        <div class="featured-pub-content">
-          <h3>
-            <a href="{link}" target="_blank" rel="noopener">{pub['title']}</a>
-          </h3>
-          <p class="pub-venue-tags">
-            {render_venue_tags(pub['venue'])}{'' if str(pub['year']) in pub['venue'] else f' <span class="venue-tag venue-tag--plain">{pub["year"]}</span>'}
-          </p>
-          <p class="featured-pub-authors">{pub['authors']}</p>{equal_note}
-{links_html}
+    for pub in (p for p in publications if p.get("selected")):
+        link = pub.get("link") or next(iter(pub.get("links", {}).values()), "")
+        title = f'<a href="{link}" target="_blank" rel="noopener">{pub["title"]}</a>' if link else pub["title"]
+        year_tag = "" if str(pub["year"]) in pub["venue"] else f' <span class="venue-tag venue-tag--plain">{pub["year"]}</span>'
+        note = '<p class="featured-pub-note"><sup>*</sup> denotes equal contribution.</p>' if "<sup>*</sup>" in pub["authors"] else ""
+        buttons = " ".join(f'<a href="{url}" class="pub-btn" target="_blank" rel="noopener">{name}</a>' for name, url in pub.get("links", {}).items())
+        cards.append(f"""      <article class="home-pub">
+        <img src="{pub['image']}" alt="" />
+        <div>
+          <h3>{title}</h3>
+          <p class="pub-venue-tags">{render_venue_tags(pub['venue'])}{year_tag}</p>
+          <p>{pub.get('description', '')}</p>
+          <p class="home-pub__authors">{pub['authors']}</p>{note}
+          <div class="pub-actions">{buttons}</div>
         </div>
       </article>""")
-
     return "\n".join(cards)
 
 NON_PEER_REVIEWED = ("preprint", "under review", "workshop", "thesis")
@@ -231,7 +190,6 @@ def build():
     base_template = open(TEMPLATES_DIR / "base.html", "r", encoding="utf-8").read()
 
     rendered_profile = render_profile_card(profile)
-    rendered_sidebar_news = render_sidebar_news(news, count=3)
     rendered_featured_pubs = render_featured_publications(publications)
     rendered_all_pubs = render_all_publications(publications)
     rendered_resume_pubs = render_resume_publications(publications)
@@ -246,9 +204,11 @@ def build():
             "page_url": "/",
             "current_nav": "home",
             "page_header": "",
-            "sidebar_extra": f"\n{rendered_sidebar_news}",
+            "single_column": True,
             "substitutions": {
-                "{{featured_publications}}": rendered_featured_pubs
+                "{{featured_publications}}": rendered_featured_pubs,
+                "{{home_news}}": render_home_news(news),
+                "{{social_links}}": render_social_links(profile)
             }
         },
         {
@@ -259,7 +219,6 @@ def build():
             "page_url": "/publications/",
             "current_nav": "publications",
             "page_header": "\n        <h1>Publications</h1>\n      ",
-            "sidebar_extra": "",
             "substitutions": {
                 "{{publications_list}}": rendered_all_pubs
             }
@@ -272,7 +231,6 @@ def build():
             "page_url": "/news/",
             "current_nav": "news",
             "page_header": "\n        <h1>News</h1>\n      ",
-            "sidebar_extra": "",
             "substitutions": {
                 "{{news_timeline}}": rendered_timeline
             }
@@ -285,7 +243,6 @@ def build():
             "page_url": "/resume/",
             "current_nav": "resume",
             "page_header": "\n        <h1>Resume</h1>\n      ",
-            "sidebar_extra": "",
             "substitutions": {
                 "{{resume_publications}}": rendered_resume_pubs
             }
@@ -298,7 +255,6 @@ def build():
             "page_url": "/404.html",
             "current_nav": "",
             "page_header": "\n        <h1>Page Not Found</h1>\n      ",
-            "sidebar_extra": "",
             "substitutions": {}
         }
     ]
@@ -332,11 +288,14 @@ def build():
         page_body = page_body.replace("{{resume_pdf}}", profile.get("resume_pdf", "#"))
 
         html = base_template
+        if p.get("single_column"):
+            sidebar = '<div id="main" role="main">\n    <div class="article-author-side">\n{{profile_card}}\n    </div>'
+            assert sidebar in html
+            html = html.replace(sidebar, '<div id="main" class="main--single" role="main">')
         html = html.replace("{{title}}", p["title"])
         html = html.replace("{{page_description}}", p["page_description"])
         html = html.replace("{{page_url}}", p["page_url"])
         html = html.replace("{{profile_card}}", rendered_profile)
-        html = html.replace("{{sidebar_extra}}", p["sidebar_extra"])
         html = html.replace("{{page_header}}", p["page_header"])
         html = html.replace("{{content}}", page_body)
 
