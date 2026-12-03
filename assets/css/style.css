@@ -125,6 +125,19 @@ h2 {
   object-fit: cover;
 }
 
+.intro__photo {
+  margin: 0;
+}
+
+.intro__photo figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--soft);
+}
+
 .intro h1 {
   margin: 0;
 }
