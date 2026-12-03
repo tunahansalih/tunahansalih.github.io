@@ -258,6 +258,7 @@ a.pub__title:hover {
 
 .pub__links > * {
   margin-right: 0.6rem;
+  white-space: nowrap;
 }
 
 .pub__desc {

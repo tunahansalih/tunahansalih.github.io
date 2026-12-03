@@ -5,7 +5,7 @@
     "year": 2026,
     "venue": "arXiv preprint",
     "authors": "<strong>Tuna Han Salih Meral</strong>, Kaan Oktay, Alec Helbling, Atakan Kara, Duen Horng Chau, Pinar Yanardag",
-    "description": "Shows that fixed, input-independent steering vectors added to a frozen diffusion transformer recover 90–96% of the reward gains of six RL-tuned image models, with 65x fewer parameters than the RL-tuned LoRA.",
+    "description": "Shows that fixed, input-independent steering vectors added to a frozen diffusion transformer recover 90.0–96.3% of the reward gains of six RL-tuned image models and 89.8% / 111.9% on two RL-tuned video models. On SD3.5-M, the vectors hold 65× fewer parameters than the RL-tuned LoRA.",
     "link": "https://arxiv.org/abs/2611.26627",
     "links": {
       "Paper": "https://arxiv.org/abs/2611.26627",
@@ -112,19 +112,6 @@
     "bibtex": "@inproceedings{meral2025clora,\n  title={CLoRA: A Contrastive Approach to Compose Multiple LoRA Models},\n  author={Meral, Tuna Han Salih and Simsar, Enis and Tombari, Federico and Yanardag, Pinar},\n  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},\n  year={2025}\n}",
     "selected": true,
     "image": "/images/publications/clora.jpg"
-  },
-  {
-    "id": "pub-5",
-    "title": "SteerCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Steering Vectors in Large Language Models",
-    "year": 2025,
-    "venue": "Under review",
-    "authors": "<strong>Tuna Han Salih Meral</strong>, Connor Dunlop, Sanmitra Bhattacharya, Balaji Veeramani, Stephen Adams, Edward Bowen, Pinar Yanardag",
-    "description": "SteerCLR discovers interpretable steering vectors for controlling implicit LLM behaviors by learning contrastive representations of internal activations.",
-    "link": "",
-    "links": {},
-    "bibtex": "",
-    "selected": false,
-    "image": "/images/publications/steerclr.jpg"
   },
   {
     "id": "pub-6",

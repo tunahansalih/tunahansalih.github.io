@@ -72,7 +72,9 @@ def render_all_publications(publications):
 
 def render_news_item(item):
     links = " ".join(f'<a href="{l["url"]}"{new_tab(l["url"])}>{l["text"]}</a>' for l in item.get("links", []))
-    return f'  <li><time>{item["date"]}</time><span>{item["content"]} {links}</span></li>'
+    # Same link spacing as publication entries.
+    links = f' <span class="pub__links">{links}</span>' if links else ""
+    return f'  <li><time>{item["date"]}</time><span>{item["content"]}{links}</span></li>'
 
 def render_home_news(news_items, count=5):
     return "\n".join(render_news_item(n) for n in [n for n in news_items if n.get("sidebar", True)][:count])
