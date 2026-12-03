@@ -28,7 +28,7 @@
       "Project Page": "https://aligning-latent-geometry.github.io"
     },
     "bibtex": "@article{meral2026aligning,\n  title={Aligning Latent Geometry for Spherical Flow Matching in Image Generation},\n  author={Meral, Tuna Han Salih and Oktay, Kaan and Yesiltepe, Hidir and Akan, Adil Kaan and Yanardag, Pinar},\n  journal={arXiv preprint arXiv:2605.15193},\n  year={2026}\n}",
-    "selected": false,
+    "selected": true,
     "image": "/images/publications/aligning-latent-geometry.jpg"
   },
   {
@@ -76,7 +76,7 @@
       "Project Page": "https://motionflow-diffusion.github.io"
     },
     "bibtex": "@inproceedings{meral2026motionflow,\n  title={MotionFlow: Attention-Driven Motion Transfer in Video Diffusion Models},\n  author={Meral, Tuna Han Salih and Yesiltepe, Hidir and Dunlop, Connor and Yanardag, Pinar},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  year={2026}\n}",
-    "selected": false,
+    "selected": true,
     "image": "/images/publications/motionflow.jpg"
   },
   {

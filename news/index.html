@@ -21,437 +21,74 @@
   <meta name="twitter:description" content="Recent research news, paper releases, fellowship awards, and career milestones for Tuna Meral.">
   <meta name="twitter:site" content="@tunahansalih">
 
-  <!-- Icons and Styles -->
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="shortcut icon" href="/favicon.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="page">
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Tuna Meral</a>
+    <nav aria-label="Main navigation">
+      <a href="/publications/">Publications</a>
+      <a href="/news/" aria-current="page">News</a>
+      <a href="https://drive.google.com/file/d/1RxtH5A56p0lZVManDSTV9uilSw3wbbzg/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
 
-  <header class="main-header academic-header">
-  <div class="navigation-wrapper">
-    <div class="site-name">
-      <a href="/" class="site-mark" aria-label="Tuna Meral">
-        <img src="/favicon.png" alt="" aria-hidden="true">
-      </a>
-    </div>
-
-    <div class="nav-controls">
-      <nav role="navigation" class="site-nav" aria-label="Main navigation">
-        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-
-        <ul id="nav-menu" class="nav-menu">
-            <li class="nav-item">
-              <a href="/" class="nav-link">
-                Home
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="/publications/" class="nav-link">
-                Publications
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="/news/" class="nav-link">
-                News
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="/resume/" class="nav-link">
-                Resume
-              </a>
-            </li>
-        </ul>
-      </nav>
-
-    </div>
-  </div>
-</header>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', function () {
-        const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
-        navToggle.setAttribute('aria-expanded', !isExpanded);
-        navMenu.classList.toggle('active');
-      });
-
-      document.addEventListener('click', function (event) {
-        if (!navToggle.contains(event.target) && !navMenu.contains(event.target)) {
-          navMenu.classList.remove('active');
-          navToggle.setAttribute('aria-expanded', 'false');
-        }
-      });
-
-      const navLinks = document.querySelectorAll('.nav-link');
-      navLinks.forEach(function (link) {
-        link.addEventListener('click', function () {
-          navMenu.classList.remove('active');
-          navToggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-
-  });
-</script>
-
-  <div id="main" role="main">
-    <div class="article-author-side">
-<aside class="academic-author-card profile-card">
-  <div class="profile-card__photo-wrap">
-    <img src="/images/bio-avatar.jpg" class="academic-bio-photo profile-card__photo"
-      alt="Tuna Meral portrait">
-  </div>
-
-  <p class="academic-author-name profile-card__name">Tuna Meral</p>
-  <p class="profile-card__role">Ph.D. Candidate</p>
-  <p class="profile-card__affiliation">Virginia Tech &bull; Computer Science</p>
-
-  <div class="social-icons profile-card__social">
-    <a href="https://scholar.google.com/citations?user=5ZAhf5IAAAAJ" class="author-social" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-    <a href="https://github.com/tunahansalih" class="author-social" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-    <a href="https://linkedin.com/in/tmeral" class="author-social" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-    <a href="mailto:mail@tmeral.com" class="author-social" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
-    <a href="https://twitter.com/tunahansalih" class="author-social" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-  </div>
-</aside>
-    </div>
-    <article class="page">
+  <main class="wrap">
 
         <h1>News</h1>
       
-      <div class="article-wrap">
 <p>Recent papers, milestones, and awards.</p>
 
-<section id="news" class="timeline-section">
-  <div class="timeline">
-          <h2 class="pub-year-heading">2026</h2>
+<h2>2026</h2>
+<ul class="dated">
+  <li><time>Nov 2026</time><span>Released the <em>RL Post-Training in Diffusion Transformers Is Activation Steering</em> preprint on arXiv. <a href="https://arxiv.org/abs/2611.26627" target="_blank" rel="noopener">Paper</a> <a href="https://rl-is-steering.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Sep 2026</time><span>VideoMLA was accepted to NeurIPS 2026. <a href="https://arxiv.org/abs/2605.30351" target="_blank" rel="noopener">Paper</a></span></li>
+  <li><time>Sep 2026</time><span>I am officially on the job market! Completing my Ph.D. in Spring 2027 and actively seeking full-time Research Scientist/Engineer roles in generative AI, video and image generation, and foundation models. <a href="https://drive.google.com/file/d/1RxtH5A56p0lZVManDSTV9uilSw3wbbzg/view?usp=sharing" target="_blank" rel="noopener">CV</a></span></li>
+  <li><time>Aug 2026</time><span>Completed a research internship at Waymo working on open-vocabulary 3D perception. </span></li>
+  <li><time>May 2026</time><span>Selected as an Outstanding Reviewer at CVPR 2026. </span></li>
+  <li><time>May 2026</time><span>Released the <em>Aligning Latent Geometry for Spherical Flow Matching in Image Generation</em> preprint on arXiv. <a href="https://arxiv.org/abs/2605.15193" target="_blank" rel="noopener">Paper</a> <a href="https://aligning-latent-geometry.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>May 2026</time><span>Started a research internship at Waymo. </span></li>
+  <li><time>Feb 2026</time><span>Passed the Ph.D. preliminary exam and advanced to candidacy. Dissertation: <em>Representation Steering as a Control Surface for Generative Models</em>. </span></li>
+  <li><time>Feb 2026</time><span>Infinity-RoPE was accepted to CVPR 2026. <a href="https://arxiv.org/abs/2511.20649" target="_blank" rel="noopener">Paper</a> <a href="https://infinity-rope.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+</ul>
+<h2>2025</h2>
+<ul class="dated">
+  <li><time>Dec 2025</time><span>The CVPR 2026 Personalization in Generative AI (P13N) workshop proposal was accepted. This is the second workshop edition. <a href="https://p13n-workshop.github.io/" target="_blank" rel="noopener">Website</a></span></li>
+  <li><time>Nov 2025</time><span>Released the Infinity-RoPE preprint on arXiv. <a href="https://arxiv.org/abs/2511.20649" target="_blank" rel="noopener">Paper</a> <a href="https://infinity-rope.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Nov 2025</time><span>MotionFlow was accepted to AAAI 2026 (Main Technical Track). <a href="https://arxiv.org/abs/2412.05275" target="_blank" rel="noopener">Paper</a> <a href="https://motionflow-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Aug 2025</time><span>Received the fal Ph.D. Fellowship for Fall 2025-Spring 2026 to support research on controllable and efficient vision generation. <a href="https://fal.ai" target="_blank" rel="noopener">fal Ph.D. Fellowship</a></span></li>
+  <li><time>Aug 2025</time><span>Selected as a finalist for the Qualcomm Innovation Fellowship. <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/finalists" target="_blank" rel="noopener">Finalists</a></span></li>
+  <li><time>Jul 2025</time><span>CLoRA was selected as a Highlight Paper at ICCV 2025. <a href="https://arxiv.org/abs/2403.19776" target="_blank" rel="noopener">Paper</a></span></li>
+  <li><time>Jun 2025</time><span>CLoRA was accepted to ICCV 2025. <a href="https://arxiv.org/abs/2403.19776" target="_blank" rel="noopener">Paper</a></span></li>
+  <li><time>May 2025</time><span>Started at Amazon AGI Foundations as an Applied Scientist Intern in San Francisco, working on video foundation models. </span></li>
+  <li><time>May 2025</time><span>ConceptAttention received the Best Paper Award at the 2nd Workshop on Visual Concepts (CVPR 2025). <a href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">Paper</a></span></li>
+  <li><time>May 2025</time><span>ConceptAttention was accepted to ICML 2025 as an Oral. <a href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">Paper</a></span></li>
+  <li><time>Apr 2025</time><span>The ICCV 2025 Personalization in Generative AI workshop proposal was accepted. <a href="https://p13n-workshop.github.io/" target="_blank" rel="noopener">Website</a></span></li>
+  <li><time>Feb 2025</time><span>Released the ConceptAttention preprint on arXiv. <a href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">Paper</a></span></li>
+</ul>
+<h2>2024</h2>
+<ul class="dated">
+  <li><time>Nov 2024</time><span>Released the MotionFlow preprint on arXiv. <a href="https://motionflow-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Nov 2024</time><span>Released the MotionShop preprint on arXiv. <a href="https://motionshop-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Oct 2024</time><span>Received a Deloitte research grant at Virginia Tech for mechanistic interpretability research on large language models. </span></li>
+  <li><time>Aug 2024</time><span>Completed a research internship at Adobe, focusing on instruction-based video editing with diffusion transformers. </span></li>
+  <li><time>Jun 2024</time><span>Conditional Information Gain Trellis was accepted to Pattern Recognition Letters. <a href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" target="_blank" rel="noopener">Paper</a></span></li>
+  <li><time>May 2024</time><span>Started a Summer 2024 research internship at Adobe. </span></li>
+  <li><time>May 2024</time><span>CONFORM was accepted to CVPR 2024. <a href="https://conform-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Mar 2024</time><span>Released the CLoRA preprint on arXiv. <a href="https://clora-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Jan 2024</time><span>Open-sourced the code for CONFORM. <a href="https://github.com/gemlab-vt/CONFORM" target="_blank" rel="noopener">Code</a> <a href="https://conform-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+</ul>
+<h2>2023</h2>
+<ul class="dated">
+  <li><time>Dec 2023</time><span>Released the CONFORM preprint on arXiv. <a href="https://conform-diffusion.github.io" target="_blank" rel="noopener">Project Page</a></span></li>
+  <li><time>Aug 2023</time><span>Started the Ph.D. in Computer Science at Virginia Tech, advised by Pinar Yanardag. </span></li>
+</ul>
 
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Nov 2026</p>
-          <div class="timeline-content">
-            Released the <em>RL Post-Training in Diffusion Transformers Is Activation Steering</em> preprint on arXiv.
-          </div>
+  </main>
 
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2611.26627" class="timeline-link" target="_blank" rel="noopener">Paper</a> <a href="https://rl-is-steering.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Sep 2026</p>
-          <div class="timeline-content">
-            VideoMLA was accepted to NeurIPS 2026.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2605.30351" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Sep 2026</p>
-          <div class="timeline-content">
-            I am officially on the job market! Completing my Ph.D. in Spring 2027 and actively seeking full-time Research Scientist/Engineer roles in generative AI, video and image generation, and foundation models.
-          </div>
-
-            <div class="timeline-links">
-              <a href="/resume/" class="timeline-link">Resume</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="internship">
-          <p class="timeline-date">Aug 2026</p>
-          <div class="timeline-content">
-            Completed a research internship at Waymo working on open-vocabulary 3D perception.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">May 2026</p>
-          <div class="timeline-content">
-            Selected as an Outstanding Reviewer at CVPR 2026.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">May 2026</p>
-          <div class="timeline-content">
-            Released the <em>Aligning Latent Geometry for Spherical Flow Matching in Image Generation</em> preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2605.15193" class="timeline-link" target="_blank" rel="noopener">Paper</a> <a href="https://aligning-latent-geometry.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="internship">
-          <p class="timeline-date">May 2026</p>
-          <div class="timeline-content">
-            Started a research internship at Waymo.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Feb 2026</p>
-          <div class="timeline-content">
-            Passed the Ph.D. preliminary exam and advanced to candidacy. Dissertation: <em>Representation Steering as a Control Surface for Generative Models</em>.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Feb 2026</p>
-          <div class="timeline-content">
-            Infinity-RoPE was accepted to CVPR 2026.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2511.20649" class="timeline-link" target="_blank" rel="noopener">Paper</a> <a href="https://infinity-rope.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-      <h2 class="pub-year-heading">2025</h2>
-
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Dec 2025</p>
-          <div class="timeline-content">
-            The CVPR 2026 Personalization in Generative AI (P13N) workshop proposal was accepted. This is the second workshop edition.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://p13n-workshop.github.io/" class="timeline-link" target="_blank" rel="noopener">Website</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Nov 2025</p>
-          <div class="timeline-content">
-            Released the Infinity-RoPE preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2511.20649" class="timeline-link" target="_blank" rel="noopener">Paper</a> <a href="https://infinity-rope.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Nov 2025</p>
-          <div class="timeline-content">
-            MotionFlow was accepted to AAAI 2026 (Main Technical Track).
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2412.05275" class="timeline-link" target="_blank" rel="noopener">Paper</a> <a href="https://motionflow-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="grant">
-          <p class="timeline-date">Aug 2025</p>
-          <div class="timeline-content">
-            Received the fal Ph.D. Fellowship for Fall 2025-Spring 2026 to support research on controllable and efficient vision generation.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://fal.ai" class="timeline-link" target="_blank" rel="noopener">fal Ph.D. Fellowship</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Aug 2025</p>
-          <div class="timeline-content">
-            Selected as a finalist for the Qualcomm Innovation Fellowship.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/finalists" class="timeline-link" target="_blank" rel="noopener">Finalists</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Jul 2025</p>
-          <div class="timeline-content">
-            CLoRA was selected as a Highlight Paper at ICCV 2025.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2403.19776" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Jun 2025</p>
-          <div class="timeline-content">
-            CLoRA was accepted to ICCV 2025.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2403.19776" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="internship">
-          <p class="timeline-date">May 2025</p>
-          <div class="timeline-content">
-            Started at Amazon AGI Foundations as an Applied Scientist Intern in San Francisco, working on video foundation models.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">May 2025</p>
-          <div class="timeline-content">
-            ConceptAttention received the Best Paper Award at the 2nd Workshop on Visual Concepts (CVPR 2025).
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2502.04320" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">May 2025</p>
-          <div class="timeline-content">
-            ConceptAttention was accepted to ICML 2025 as an Oral.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2502.04320" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Apr 2025</p>
-          <div class="timeline-content">
-            The ICCV 2025 Personalization in Generative AI workshop proposal was accepted.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://p13n-workshop.github.io/" class="timeline-link" target="_blank" rel="noopener">Website</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Feb 2025</p>
-          <div class="timeline-content">
-            Released the ConceptAttention preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://arxiv.org/abs/2502.04320" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-      <h2 class="pub-year-heading">2024</h2>
-
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Nov 2024</p>
-          <div class="timeline-content">
-            Released the MotionFlow preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://motionflow-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Nov 2024</p>
-          <div class="timeline-content">
-            Released the MotionShop preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://motionshop-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="grant">
-          <p class="timeline-date">Oct 2024</p>
-          <div class="timeline-content">
-            Received a Deloitte research grant at Virginia Tech for mechanistic interpretability research on large language models.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="internship">
-          <p class="timeline-date">Aug 2024</p>
-          <div class="timeline-content">
-            Completed a research internship at Adobe, focusing on instruction-based video editing with diffusion transformers.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Jun 2024</p>
-          <div class="timeline-content">
-            Conditional Information Gain Trellis was accepted to Pattern Recognition Letters.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" class="timeline-link" target="_blank" rel="noopener">Paper</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="internship">
-          <p class="timeline-date">May 2024</p>
-          <div class="timeline-content">
-            Started a Summer 2024 research internship at Adobe.
-          </div>
-
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">May 2024</p>
-          <div class="timeline-content">
-            CONFORM was accepted to CVPR 2024.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://conform-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Mar 2024</p>
-          <div class="timeline-content">
-            Released the CLoRA preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://clora-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Jan 2024</p>
-          <div class="timeline-content">
-            Open-sourced the code for CONFORM.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://github.com/gemlab-vt/CONFORM" class="timeline-link" target="_blank" rel="noopener">Code</a> <a href="https://conform-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-      <h2 class="pub-year-heading">2023</h2>
-
-        <article class="timeline-item" data-type="publication">
-          <p class="timeline-date">Dec 2023</p>
-          <div class="timeline-content">
-            Released the CONFORM preprint on arXiv.
-          </div>
-
-            <div class="timeline-links">
-              <a href="https://conform-diffusion.github.io" class="timeline-link" target="_blank" rel="noopener">Project Page</a>
-            </div>
-        </article>
-        <article class="timeline-item" data-type="milestone">
-          <p class="timeline-date">Aug 2023</p>
-          <div class="timeline-content">
-            Started the Ph.D. in Computer Science at Virginia Tech, advised by Pinar Yanardag.
-          </div>
-
-        </article>
-  </div>
-</section>
-
-      </div>
-    </article>
-  </div>
-
-  <div class="footer-wrap">
-    <footer>
-      <span>&copy; 2026 Tuna Meral.</span>
-    </footer>
-  </div>
+  <footer class="site-footer">&copy; 2026 Tuna Meral</footer>
 
 <script src="https://www.w3counter.com/tracker.js?id=135831" async></script>
 </body>

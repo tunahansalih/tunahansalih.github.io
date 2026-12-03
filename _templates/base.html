@@ -21,111 +21,26 @@
   <meta name="twitter:description" content="{{page_description}}">
   <meta name="twitter:site" content="@tunahansalih">
 
-  <!-- Icons and Styles -->
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="shortcut icon" href="/favicon.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="page">
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Tuna Meral</a>
+    <nav aria-label="Main navigation">
+      <a href="/publications/"{{nav_active_publications}}>Publications</a>
+      <a href="/news/"{{nav_active_news}}>News</a>
+      <a href="{{resume_pdf}}" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
 
-  <header class="main-header academic-header">
-  <div class="navigation-wrapper">
-    <div class="site-name">
-      <a href="/" class="site-mark" aria-label="Tuna Meral">
-        <img src="/favicon.png" alt="" aria-hidden="true">
-      </a>
-    </div>
-
-    <div class="nav-controls">
-      <nav role="navigation" class="site-nav" aria-label="Main navigation">
-        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-
-        <ul id="nav-menu" class="nav-menu">
-            <li class="nav-item{{nav_active_home}}">
-              <a href="/" class="nav-link">
-                Home
-              </a>
-            </li>
-            <li class="nav-item{{nav_active_publications}}">
-              <a href="/publications/" class="nav-link">
-                Publications
-              </a>
-            </li>
-            <li class="nav-item{{nav_active_news}}">
-              <a href="/news/" class="nav-link">
-                News
-              </a>
-            </li>
-            <li class="nav-item{{nav_active_resume}}">
-              <a href="/resume/" class="nav-link">
-                Resume
-              </a>
-            </li>
-        </ul>
-      </nav>
-
-    </div>
-  </div>
-</header>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', function () {
-        const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
-        navToggle.setAttribute('aria-expanded', !isExpanded);
-        navMenu.classList.toggle('active');
-      });
-
-      document.addEventListener('click', function (event) {
-        if (!navToggle.contains(event.target) && !navMenu.contains(event.target)) {
-          navMenu.classList.remove('active');
-          navToggle.setAttribute('aria-expanded', 'false');
-        }
-      });
-
-      const navLinks = document.querySelectorAll('.nav-link');
-      navLinks.forEach(function (link) {
-        link.addEventListener('click', function () {
-          navMenu.classList.remove('active');
-          navToggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-
-  });
-</script>
-
-  <div id="main" role="main">
-    <div class="article-author-side">
-{{profile_card}}
-    </div>
-    <article class="page">
+  <main class="wrap">
 {{page_header}}
-      <div class="article-wrap">
 {{content}}
-      </div>
-    </article>
-  </div>
+  </main>
 
-  <div class="footer-wrap">
-    <footer>
-      <span>&copy; 2026 Tuna Meral.</span>
-    </footer>
-  </div>
+  <footer class="site-footer">&copy; 2026 Tuna Meral</footer>
 
 <script src="https://www.w3counter.com/tracker.js?id=135831" async></script>
 </body>

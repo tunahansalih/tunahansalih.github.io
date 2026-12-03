@@ -21,354 +21,190 @@
   <meta name="twitter:description" content="Publications and preprints by Tuna Meral on generative AI, spherical flow matching, and video diffusion models.">
   <meta name="twitter:site" content="@tunahansalih">
 
-  <!-- Icons and Styles -->
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="shortcut icon" href="/favicon.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="page">
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Tuna Meral</a>
+    <nav aria-label="Main navigation">
+      <a href="/publications/" aria-current="page">Publications</a>
+      <a href="/news/">News</a>
+      <a href="https://drive.google.com/file/d/1RxtH5A56p0lZVManDSTV9uilSw3wbbzg/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </header>
 
-  <header class="main-header academic-header">
-  <div class="navigation-wrapper">
-    <div class="site-name">
-      <a href="/" class="site-mark" aria-label="Tuna Meral">
-        <img src="/favicon.png" alt="" aria-hidden="true">
-      </a>
-    </div>
-
-    <div class="nav-controls">
-      <nav role="navigation" class="site-nav" aria-label="Main navigation">
-        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-
-        <ul id="nav-menu" class="nav-menu">
-            <li class="nav-item">
-              <a href="/" class="nav-link">
-                Home
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a href="/publications/" class="nav-link">
-                Publications
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="/news/" class="nav-link">
-                News
-              </a>
-            </li>
-            <li class="nav-item">
-              <a href="/resume/" class="nav-link">
-                Resume
-              </a>
-            </li>
-        </ul>
-      </nav>
-
-    </div>
-  </div>
-</header>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-
-    if (navToggle && navMenu) {
-      navToggle.addEventListener('click', function () {
-        const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
-        navToggle.setAttribute('aria-expanded', !isExpanded);
-        navMenu.classList.toggle('active');
-      });
-
-      document.addEventListener('click', function (event) {
-        if (!navToggle.contains(event.target) && !navMenu.contains(event.target)) {
-          navMenu.classList.remove('active');
-          navToggle.setAttribute('aria-expanded', 'false');
-        }
-      });
-
-      const navLinks = document.querySelectorAll('.nav-link');
-      navLinks.forEach(function (link) {
-        link.addEventListener('click', function () {
-          navMenu.classList.remove('active');
-          navToggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-
-  });
-</script>
-
-  <div id="main" role="main">
-    <div class="article-author-side">
-<aside class="academic-author-card profile-card">
-  <div class="profile-card__photo-wrap">
-    <img src="/images/bio-avatar.jpg" class="academic-bio-photo profile-card__photo"
-      alt="Tuna Meral portrait">
-  </div>
-
-  <p class="academic-author-name profile-card__name">Tuna Meral</p>
-  <p class="profile-card__role">Ph.D. Candidate</p>
-  <p class="profile-card__affiliation">Virginia Tech &bull; Computer Science</p>
-
-  <div class="social-icons profile-card__social">
-    <a href="https://scholar.google.com/citations?user=5ZAhf5IAAAAJ" class="author-social" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-    <a href="https://github.com/tunahansalih" class="author-social" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-    <a href="https://linkedin.com/in/tmeral" class="author-social" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-    <a href="mailto:mail@tmeral.com" class="author-social" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
-    <a href="https://twitter.com/tunahansalih" class="author-social" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-  </div>
-</aside>
-    </div>
-    <article class="page">
+  <main class="wrap">
 
         <h1>Publications</h1>
       
-      <div class="article-wrap">
 <p>Papers and preprints, ordered from most recent to earliest.</p>
 
-<section id="publications" class="academic-publications-list">
-  <div class="academic-publications-container">
-        <h2 class="pub-year-heading">2026</h2>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2611.26627" target="_blank" rel="noopener">
-            <img src="/images/publications/rl-is-steering.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="RL Post-Training in Diffusion Transformers Is Activation Steering" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2611.26627" target="_blank" rel="noopener">RL Post-Training in Diffusion Transformers Is Activation Steering</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">arXiv preprint</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong>, Kaan Oktay, Alec Helbling, Atakan Kara, Duen Horng Chau, Pinar Yanardag</p>
-          <p class="featured-pub-desc">Shows that fixed, input-independent steering vectors added to a frozen diffusion transformer recover 90–96% of the reward gains of six RL-tuned image models, with 65x fewer parameters than the RL-tuned LoRA.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2611.26627" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://rl-is-steering.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-15" onclick="toggleCitation('pub-15', this)">Cite</button></div>
-          <div id="pub-15" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-15', this)">Copy</button>
-            <pre>@article{meral2026rl,
+<h2>2026</h2>
+  <article class="pub">
+    <img src="/images/publications/rl-is-steering.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2611.26627" target="_blank" rel="noopener">RL Post-Training in Diffusion Transformers Is Activation Steering</a>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong>, Kaan Oktay, Alec Helbling, Atakan Kara, Duen Horng Chau, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">arXiv preprint 2026</span> <span class="pub__links"><a href="https://arxiv.org/abs/2611.26627" target="_blank" rel="noopener">Paper</a> <a href="https://rl-is-steering.github.io" target="_blank" rel="noopener">Project Page</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-15" onclick="toggleCitation('pub-15', this)">Cite</button></span></span><p class="pub__desc">Shows that fixed, input-independent steering vectors added to a frozen diffusion transformer recover 90–96% of the reward gains of six RL-tuned image models, with 65x fewer parameters than the RL-tuned LoRA.</p>
+      <div id="pub-15" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-15', this)">Copy</button>
+        <pre>@article{meral2026rl,
   title={RL Post-Training in Diffusion Transformers Is Activation Steering},
   author={Meral, Tuna Han Salih and Oktay, Kaan and Helbling, Alec and Kara, Atakan and Chau, Duen Horng and Yanardag, Pinar},
   journal={arXiv preprint arXiv:2611.26627},
   year={2026}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2605.15193" target="_blank" rel="noopener">
-            <img src="/images/publications/aligning-latent-geometry.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="Aligning Latent Geometry for Spherical Flow Matching in Image Generation" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2605.15193" target="_blank" rel="noopener">Aligning Latent Geometry for Spherical Flow Matching in Image Generation</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">arXiv preprint</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong>, Kaan Oktay, Hidir Yesiltepe, Adil Kaan Akan, Pinar Yanardag</p>
-          <p class="featured-pub-desc">Projects VAE tokens and Gaussian noise onto a fixed-radius shell and trains flow matching along spherical arcs, which reduces FID by up to 50% on standard tokenizers without modifying the diffusion architecture.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2605.15193" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://aligning-latent-geometry.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-1" onclick="toggleCitation('pub-1', this)">Cite</button></div>
-          <div id="pub-1" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-1', this)">Copy</button>
-            <pre>@article{meral2026aligning,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/aligning-latent-geometry.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2605.15193" target="_blank" rel="noopener">Aligning Latent Geometry for Spherical Flow Matching in Image Generation</a>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong>, Kaan Oktay, Hidir Yesiltepe, Adil Kaan Akan, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">arXiv preprint 2026</span> <span class="pub__links"><a href="https://arxiv.org/abs/2605.15193" target="_blank" rel="noopener">Paper</a> <a href="https://aligning-latent-geometry.github.io" target="_blank" rel="noopener">Project Page</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-1" onclick="toggleCitation('pub-1', this)">Cite</button></span></span><p class="pub__desc">Projects VAE tokens and Gaussian noise onto a fixed-radius shell and trains flow matching along spherical arcs, which reduces FID by up to 50% on standard tokenizers without modifying the diffusion architecture.</p>
+      <div id="pub-1" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-1', this)">Copy</button>
+        <pre>@article{meral2026aligning,
   title={Aligning Latent Geometry for Spherical Flow Matching in Image Generation},
   author={Meral, Tuna Han Salih and Oktay, Kaan and Yesiltepe, Hidir and Akan, Adil Kaan and Yanardag, Pinar},
   journal={arXiv preprint arXiv:2605.15193},
   year={2026}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2605.30351" target="_blank" rel="noopener">
-            <img src="/images/publications/videomla.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2605.30351" target="_blank" rel="noopener">VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">NeurIPS 2026</span></p>
-          <p class="featured-pub-authors">Hidir Yesiltepe, Jiazhen Hu, <strong>Tuna Han Salih Meral</strong>, Adil Kaan Akan, Kaan Oktay, Hoda Eldardiry, Pinar Yanardag</p>
-          <p class="featured-pub-desc">Introduces Multi-Head Latent Attention for autoregressive video diffusion to reduce KV-cache memory by 92.7% through shared low-rank representations on minute-scale long-horizon generation.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2605.30351" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://videomla.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-2" onclick="toggleCitation('pub-2', this)">Cite</button></div>
-          <div id="pub-2" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-2', this)">Copy</button>
-            <pre>@inproceedings{yesiltepe2026videomla,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/videomla.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2605.30351" target="_blank" rel="noopener">VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion</a>
+      <span class="pub__authors">Hidir Yesiltepe, Jiazhen Hu, <strong>Tuna Han Salih Meral</strong>, Adil Kaan Akan, Kaan Oktay, Hoda Eldardiry, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">NeurIPS 2026</span> <span class="pub__links"><a href="https://arxiv.org/abs/2605.30351" target="_blank" rel="noopener">Paper</a> <a href="https://videomla.github.io" target="_blank" rel="noopener">Project Page</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-2" onclick="toggleCitation('pub-2', this)">Cite</button></span></span><p class="pub__desc">Introduces Multi-Head Latent Attention for autoregressive video diffusion to reduce KV-cache memory by 92.7% through shared low-rank representations on minute-scale long-horizon generation.</p>
+      <div id="pub-2" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-2', this)">Copy</button>
+        <pre>@inproceedings{yesiltepe2026videomla,
   title={VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion},
   author={Yesiltepe, Hidir and Hu, Jiazhen and Meral, Tuna Han Salih and Akan, Adil Kaan and Oktay, Kaan and Eldardiry, Hoda and Yanardag, Pinar},
   booktitle={Advances in Neural Information Processing Systems},
   year={2026}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2511.20649" target="_blank" rel="noopener">
-            <img src="/images/publications/infinity-rope.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges from Autoregressive Self-Rollout" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2511.20649" target="_blank" rel="noopener">Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges from Autoregressive Self-Rollout</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">CVPR 2026</span></p>
-          <p class="featured-pub-authors">Hidir Yesiltepe, <strong>Tuna Han Salih Meral</strong>, Adil Kaan Akan, Kaan Oktay, Pinar Yanardag</p>
-          <p class="featured-pub-desc">Infinity-RoPE provides plug-and-play inference strategies for long-horizon video generation with action control and scene transitions.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2511.20649" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://infinity-rope.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-3" onclick="toggleCitation('pub-3', this)">Cite</button></div>
-          <div id="pub-3" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-3', this)">Copy</button>
-            <pre>@inproceedings{yesiltepe2026infinityrope,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/infinity-rope.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2511.20649" target="_blank" rel="noopener">Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges from Autoregressive Self-Rollout</a>
+      <span class="pub__authors">Hidir Yesiltepe, <strong>Tuna Han Salih Meral</strong>, Adil Kaan Akan, Kaan Oktay, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">CVPR 2026</span> <span class="pub__links"><a href="https://arxiv.org/abs/2511.20649" target="_blank" rel="noopener">Paper</a> <a href="https://infinity-rope.github.io" target="_blank" rel="noopener">Project Page</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-3" onclick="toggleCitation('pub-3', this)">Cite</button></span></span><p class="pub__desc">Infinity-RoPE provides plug-and-play inference strategies for long-horizon video generation with action control and scene transitions.</p>
+      <div id="pub-3" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-3', this)">Copy</button>
+        <pre>@inproceedings{yesiltepe2026infinityrope,
   title={Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges from Autoregressive Self-Rollout},
   author={Yesiltepe, Hidir and Meral, Tuna Han Salih and Akan, Adil Kaan and Oktay, Kaan and Yanardag, Pinar},
   booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
   year={2026}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2412.05275" target="_blank" rel="noopener">
-            <img src="/images/publications/motionflow.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="MotionFlow: Attention-Driven Motion Transfer in Video Diffusion Models" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2412.05275" target="_blank" rel="noopener">MotionFlow: Attention-Driven Motion Transfer in Video Diffusion Models</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">AAAI 2026</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong>, Hidir Yesiltepe, Connor Dunlop, Pinar Yanardag</p>
-          <p class="featured-pub-desc">MotionFlow is a training-free, attention-driven method for motion transfer in video diffusion models.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2412.05275" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://motionflow-diffusion.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-7" onclick="toggleCitation('pub-7', this)">Cite</button></div>
-          <div id="pub-7" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-7', this)">Copy</button>
-            <pre>@inproceedings{meral2026motionflow,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/motionflow.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2412.05275" target="_blank" rel="noopener">MotionFlow: Attention-Driven Motion Transfer in Video Diffusion Models</a>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong>, Hidir Yesiltepe, Connor Dunlop, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">AAAI 2026</span> <span class="pub__links"><a href="https://arxiv.org/abs/2412.05275" target="_blank" rel="noopener">Paper</a> <a href="https://motionflow-diffusion.github.io" target="_blank" rel="noopener">Project Page</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-7" onclick="toggleCitation('pub-7', this)">Cite</button></span></span><p class="pub__desc">MotionFlow is a training-free, attention-driven method for motion transfer in video diffusion models.</p>
+      <div id="pub-7" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-7', this)">Copy</button>
+        <pre>@inproceedings{meral2026motionflow,
   title={MotionFlow: Attention-Driven Motion Transfer in Video Diffusion Models},
   author={Meral, Tuna Han Salih and Yesiltepe, Hidir and Dunlop, Connor and Yanardag, Pinar},
   booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
   year={2026}
 }</pre>
-          </div>
-        </div>
-      </article>
-    <h2 class="pub-year-heading">2025</h2>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">
-            <img src="/images/publications/conceptattention.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">ICML 2025</span> <span class="venue-tag venue-tag--award">Oral</span></p>
-          <p class="featured-pub-authors">Alec Helbling, <strong>Tuna Han Salih Meral</strong>, Ben Hoover, Pinar Yanardag, Duen Horng Chau</p>
-          <p class="featured-pub-desc">ConceptAttention reuses DiT attention parameters to produce contextualized concept embeddings and sharper saliency maps without extra training.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2502.04320" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://huggingface.co/spaces/helblazer811/ConceptAttention" class="pub-btn" target="_blank" rel="noopener">HF Space</a> <a href="https://github.com/helblazer811/ConceptAttention" class="pub-btn" target="_blank" rel="noopener">Code</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-4" onclick="toggleCitation('pub-4', this)">Cite</button></div>
-          <div id="pub-4" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-4', this)">Copy</button>
-            <pre>@inproceedings{helbling2025conceptattention,
+      </div>
+    </div>
+  </article>
+<h2>2025</h2>
+  <article class="pub">
+    <img src="/images/publications/conceptattention.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features</a>
+      <span class="pub__authors">Alec Helbling, <strong>Tuna Han Salih Meral</strong>, Ben Hoover, Pinar Yanardag, Duen Horng Chau</span>
+      <span class="pub__meta"><span class="venue">ICML 2025</span> <span class="award">Oral</span> <span class="pub__links"><a href="https://arxiv.org/abs/2502.04320" target="_blank" rel="noopener">Paper</a> <a href="https://huggingface.co/spaces/helblazer811/ConceptAttention" target="_blank" rel="noopener">HF Space</a> <a href="https://github.com/helblazer811/ConceptAttention" target="_blank" rel="noopener">Code</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-4" onclick="toggleCitation('pub-4', this)">Cite</button></span></span><p class="pub__desc">ConceptAttention reuses DiT attention parameters to produce contextualized concept embeddings and sharper saliency maps without extra training.</p>
+      <div id="pub-4" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-4', this)">Copy</button>
+        <pre>@inproceedings{helbling2025conceptattention,
   title={ConceptAttention: Diffusion Transformers Learn Highly Interpretable Features},
   author={Helbling, Alec and Meral, Tuna Han Salih and Hoover, Benjamin and Yanardag, Pinar and Chau, Duen Horng},
   booktitle={International Conference on Machine Learning},
   year={2025}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2403.19776" target="_blank" rel="noopener">
-            <img src="/images/publications/clora.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="CLoRA: A Contrastive Approach to Compose Multiple LoRA Models" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2403.19776" target="_blank" rel="noopener">CLoRA: A Contrastive Approach to Compose Multiple LoRA Models</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">ICCV 2025</span> <span class="venue-tag venue-tag--award">Highlight</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong><sup>*</sup>, Enis Simsar<sup>*</sup>, Federico Tombari, Pinar Yanardag</p>
-          <p class="featured-pub-note"><sup>*</sup> denotes equal contribution.</p>
-          <p class="featured-pub-desc">CLoRA composes multiple concept and style LoRAs at test time using a contrastive objective.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2403.19776" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://clora-diffusion.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <a href="https://github.com/gemlab-vt/clora" class="pub-btn" target="_blank" rel="noopener">Code</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-10" onclick="toggleCitation('pub-10', this)">Cite</button></div>
-          <div id="pub-10" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-10', this)">Copy</button>
-            <pre>@inproceedings{meral2025clora,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/clora.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2403.19776" target="_blank" rel="noopener">CLoRA: A Contrastive Approach to Compose Multiple LoRA Models</a>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong><sup>*</sup>, Enis Simsar<sup>*</sup>, Federico Tombari, Pinar Yanardag</span><span class="pub__note"><sup>*</sup> equal contribution</span>
+      <span class="pub__meta"><span class="venue">ICCV 2025</span> <span class="award">Highlight</span> <span class="pub__links"><a href="https://arxiv.org/abs/2403.19776" target="_blank" rel="noopener">Paper</a> <a href="https://clora-diffusion.github.io" target="_blank" rel="noopener">Project Page</a> <a href="https://github.com/gemlab-vt/clora" target="_blank" rel="noopener">Code</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-10" onclick="toggleCitation('pub-10', this)">Cite</button></span></span><p class="pub__desc">CLoRA composes multiple concept and style LoRAs at test time using a contrastive objective.</p>
+      <div id="pub-10" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-10', this)">Copy</button>
+        <pre>@inproceedings{meral2025clora,
   title={CLoRA: A Contrastive Approach to Compose Multiple LoRA Models},
   author={Meral, Tuna Han Salih and Simsar, Enis and Tombari, Federico and Yanardag, Pinar},
   booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},
   year={2025}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <div class="featured-pub-image-frame">
-            <img src="/images/publications/steerclr.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="SteerCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Steering Vectors in Large Language Models" />
-          </div>
-        </figure>
-        <div class="featured-pub-content">
-          <h3>SteerCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Steering Vectors in Large Language Models</h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">Under review</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong>, Connor Dunlop, Sanmitra Bhattacharya, Balaji Veeramani, Stephen Adams, Edward Bowen, Pinar Yanardag</p>
-          <p class="featured-pub-desc">SteerCLR discovers interpretable steering vectors for controlling implicit LLM behaviors by learning contrastive representations of internal activations.</p>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://openreview.net/pdf?id=EKZV46BGsS" target="_blank" rel="noopener">
-            <img src="/images/publications/mithril.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="MITHRIL: Playing Tabletop Games with Generative Policies" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://openreview.net/pdf?id=EKZV46BGsS" target="_blank" rel="noopener">MITHRIL: Playing Tabletop Games with Generative Policies</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">NeurIPS 2025 GenProCC Workshop</span></p>
-          <p class="featured-pub-authors">Michael Atkins, William Denman, <strong>Tuna Han Salih Meral</strong>, Mustafa Doga Dogan, Pinar Yanardag</p>
-          <p class="featured-pub-desc">Workshop paper on generative policies for tabletop gameplay.</p>
-          <div class="pub-actions"><a href="https://openreview.net/pdf?id=EKZV46BGsS" class="pub-btn" target="_blank" rel="noopener">Paper</a></div>
-        </div>
-      </article>
-    <h2 class="pub-year-heading">2024</h2>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2412.05355" target="_blank" rel="noopener">
-            <img src="/images/publications/motionshop.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="MotionShop: Zero-Shot Motion Transfer in Video Diffusion Models with Mixture of Score Guidance" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2412.05355" target="_blank" rel="noopener">MotionShop: Zero-Shot Motion Transfer in Video Diffusion Models with Mixture of Score Guidance</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">Preprint</span></p>
-          <p class="featured-pub-authors">Hidir Yesiltepe, <strong>Tuna Han Salih Meral</strong>, Connor Dunlop, Pinar Yanardag</p>
-          <p class="featured-pub-desc">MotionShop proposes Mixture of Score Guidance (MSG), a method for motion transfer in video diffusion models.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2412.05355" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://motionshop-diffusion.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <a href="https://github.com/gemlab-vt/MotionShop" class="pub-btn" target="_blank" rel="noopener">Code</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-8" onclick="toggleCitation('pub-8', this)">Cite</button></div>
-          <div id="pub-8" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-8', this)">Copy</button>
-            <pre>@article{yesiltepe2024motionshop,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/steerclr.jpg" alt="" loading="lazy">
+    <div>
+      <span class="pub__title">SteerCLR: A Contrastive Learning Approach for Unsupervised Discovery of Interpretable Steering Vectors in Large Language Models</span>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong>, Connor Dunlop, Sanmitra Bhattacharya, Balaji Veeramani, Stephen Adams, Edward Bowen, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">Under review 2025</span> <span class="pub__links"></span></span><p class="pub__desc">SteerCLR discovers interpretable steering vectors for controlling implicit LLM behaviors by learning contrastive representations of internal activations.</p>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/mithril.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://openreview.net/pdf?id=EKZV46BGsS" target="_blank" rel="noopener">MITHRIL: Playing Tabletop Games with Generative Policies</a>
+      <span class="pub__authors">Michael Atkins, William Denman, <strong>Tuna Han Salih Meral</strong>, Mustafa Doga Dogan, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">NeurIPS 2025 GenProCC Workshop</span> <span class="pub__links"><a href="https://openreview.net/pdf?id=EKZV46BGsS" target="_blank" rel="noopener">Paper</a></span></span><p class="pub__desc">Workshop paper on generative policies for tabletop gameplay.</p>
+    </div>
+  </article>
+<h2>2024</h2>
+  <article class="pub">
+    <img src="/images/publications/motionshop.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2412.05355" target="_blank" rel="noopener">MotionShop: Zero-Shot Motion Transfer in Video Diffusion Models with Mixture of Score Guidance</a>
+      <span class="pub__authors">Hidir Yesiltepe, <strong>Tuna Han Salih Meral</strong>, Connor Dunlop, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">Preprint 2024</span> <span class="pub__links"><a href="https://arxiv.org/abs/2412.05355" target="_blank" rel="noopener">Paper</a> <a href="https://motionshop-diffusion.github.io" target="_blank" rel="noopener">Project Page</a> <a href="https://github.com/gemlab-vt/MotionShop" target="_blank" rel="noopener">Code</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-8" onclick="toggleCitation('pub-8', this)">Cite</button></span></span><p class="pub__desc">MotionShop proposes Mixture of Score Guidance (MSG), a method for motion transfer in video diffusion models.</p>
+      <div id="pub-8" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-8', this)">Copy</button>
+        <pre>@article{yesiltepe2024motionshop,
   title={MotionShop: Zero-Shot Motion Transfer in Video Diffusion Models with Mixture of Score Guidance},
   author={Yesiltepe, Hidir and Meral, Tuna Han Salih and Dunlop, Connor and Yanardag, Pinar},
   journal={arXiv preprint arXiv:2412.05355},
   year={2024}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" target="_blank" rel="noopener">
-            <img src="/images/publications/cigt.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="Conditional Information Gain Trellis" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" target="_blank" rel="noopener">Conditional Information Gain Trellis</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">Pattern Recognition Letters</span></p>
-          <p class="featured-pub-authors">Ufuk Can Bicici, <strong>Tuna Han Salih Meral</strong>, Lale Akarun</p>
-          <p class="featured-pub-desc">Conditional Information Gain Trellis (CIGT) learns differentiable routing paths in deep convolutional networks to improve efficiency and interpretability.</p>
-          <div class="pub-actions"><a href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" class="pub-btn" target="_blank" rel="noopener">Paper</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-9" onclick="toggleCitation('pub-9', this)">Cite</button></div>
-          <div id="pub-9" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-9', this)">Copy</button>
-            <pre>@article{bicici2024conditional,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/cigt.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" target="_blank" rel="noopener">Conditional Information Gain Trellis</a>
+      <span class="pub__authors">Ufuk Can Bicici, <strong>Tuna Han Salih Meral</strong>, Lale Akarun</span>
+      <span class="pub__meta"><span class="venue">Pattern Recognition Letters 2024</span> <span class="pub__links"><a href="https://www.sciencedirect.com/science/article/pii/S0167865524001880" target="_blank" rel="noopener">Paper</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-9" onclick="toggleCitation('pub-9', this)">Cite</button></span></span><p class="pub__desc">Conditional Information Gain Trellis (CIGT) learns differentiable routing paths in deep convolutional networks to improve efficiency and interpretability.</p>
+      <div id="pub-9" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-9', this)">Copy</button>
+        <pre>@article{bicici2024conditional,
   title={Conditional Information Gain Trellis},
   author={Bicici, Ufuk Can and Meral, Tuna Han Salih and Akarun, Lale},
   journal={Pattern Recognition Letters},
@@ -377,77 +213,54 @@
   year={2024},
   publisher={Elsevier}
 }</pre>
-          </div>
-        </div>
-      </article>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <a class="featured-pub-image-frame" href="https://arxiv.org/abs/2312.06059" target="_blank" rel="noopener">
-            <img src="/images/publications/conform.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="CONFORM: Contrast is All You Need for High-Fidelity Text-to-Image Diffusion Models" />
-          </a>
-        </figure>
-        <div class="featured-pub-content">
-          <h3><a href="https://arxiv.org/abs/2312.06059" target="_blank" rel="noopener">CONFORM: Contrast is All You Need for High-Fidelity Text-to-Image Diffusion Models</a></h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">CVPR 2024</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong>, Enis Simsar, Federico Tombari, Pinar Yanardag</p>
-          <p class="featured-pub-desc">CONFORM improves text-to-image faithfulness with a contrastive objective for stronger object-attribute grounding.</p>
-          <div class="pub-actions"><a href="https://arxiv.org/abs/2312.06059" class="pub-btn" target="_blank" rel="noopener">Paper</a> <a href="https://conform-diffusion.github.io" class="pub-btn" target="_blank" rel="noopener">Project Page</a> <a href="https://github.com/gemlab-vt/CONFORM" class="pub-btn" target="_blank" rel="noopener">Code</a> <button type="button" class="pub-btn" aria-expanded="false" aria-controls="pub-11" onclick="toggleCitation('pub-11', this)">Cite</button></div>
-          <div id="pub-11" class="citation-text-academic" hidden="">
-            <button type="button" class="pub-btn pub-btn--copy" onclick="copyCitation('pub-11', this)">Copy</button>
-            <pre>@inproceedings{meral2024conform,
+      </div>
+    </div>
+  </article>
+  <article class="pub">
+    <img src="/images/publications/conform.jpg" alt="" loading="lazy">
+    <div>
+      <a class="pub__title" href="https://arxiv.org/abs/2312.06059" target="_blank" rel="noopener">CONFORM: Contrast is All You Need for High-Fidelity Text-to-Image Diffusion Models</a>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong>, Enis Simsar, Federico Tombari, Pinar Yanardag</span>
+      <span class="pub__meta"><span class="venue">CVPR 2024</span> <span class="pub__links"><a href="https://arxiv.org/abs/2312.06059" target="_blank" rel="noopener">Paper</a> <a href="https://conform-diffusion.github.io" target="_blank" rel="noopener">Project Page</a> <a href="https://github.com/gemlab-vt/CONFORM" target="_blank" rel="noopener">Code</a> <button type="button" class="link-button" aria-expanded="false" aria-controls="pub-11" onclick="toggleCitation('pub-11', this)">Cite</button></span></span><p class="pub__desc">CONFORM improves text-to-image faithfulness with a contrastive objective for stronger object-attribute grounding.</p>
+      <div id="pub-11" class="bibtex" hidden>
+        <button type="button" class="link-button" onclick="copyCitation('pub-11', this)">Copy</button>
+        <pre>@inproceedings{meral2024conform,
   title={CONFORM: Contrast is All You Need for High-Fidelity Text-to-Image Diffusion Models},
   author={Meral, Tuna Han Salih and Simsar, Enis and Tombari, Federico and Yanardag, Pinar},
   booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
   pages={9005--9014},
   year={2024}
 }</pre>
-          </div>
-        </div>
-      </article>
-    <h2 class="pub-year-heading">2022</h2>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <div class="featured-pub-image-frame">
-            <img src="/images/publications/routing-thesis.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="Unsupervised Routing Strategies for Conditional Deep Neural Networks" />
-          </div>
-        </figure>
-        <div class="featured-pub-content">
-          <h3>Unsupervised Routing Strategies for Conditional Deep Neural Networks</h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">M.S. Thesis, Bogazici University</span></p>
-          <p class="featured-pub-authors"><strong>Tuna Han Salih Meral</strong></p>
-          <p class="featured-pub-desc">Master's thesis on routing strategies for conditional deep neural networks.</p>
-        </div>
-      </article>
-    <h2 class="pub-year-heading">2020</h2>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <div class="featured-pub-image-frame">
-            <img src="/images/publications/burst.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="BURST: Software and Simulation Solutions of an Autonomous Vehicle" />
-          </div>
-        </figure>
-        <div class="featured-pub-content">
-          <h3>BURST: Software and Simulation Solutions of an Autonomous Vehicle</h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--peer">SIU 2020</span></p>
-          <p class="featured-pub-authors">Fatih Kose, Ibrahim Ozcan, Melih Dal, Metehan Yildirim, Kadir Turksoy, Kerem Zaman, <strong>Tuna Han Salih Meral</strong>, Sinan Oncu</p>
-          <p class="featured-pub-desc">Software and simulation framework contributions for autonomous vehicle development.</p>
-        </div>
-      </article>
-    <h2 class="pub-year-heading">2018</h2>
-      <article class="featured-pub-card pub-card">
-        <figure class="featured-pub-image">
-          <div class="featured-pub-image-frame">
-            <img src="/images/publications/privacy-intersection.jpg" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('featured-pub-image-frame--empty');" alt="Privacy-Preserving Intersection Management for Autonomous Vehicles" />
-          </div>
-        </figure>
-        <div class="featured-pub-content">
-          <h3>Privacy-Preserving Intersection Management for Autonomous Vehicles</h3>
-          <p class="pub-venue-tags"><span class="venue-tag venue-tag--plain">International Workshop on Agents in Traffic and Transportation</span></p>
-          <p class="featured-pub-authors">Nadin Kokciyan, Mustafa Erdogan, <strong>Tuna Han Salih Meral</strong>, Pinar Yolum</p>
-          <p class="featured-pub-desc">Approaches for privacy-aware autonomous vehicle coordination at intersections.</p>
-        </div>
-      </article>
-  </div>
-</section>
+      </div>
+    </div>
+  </article>
+<h2>2022</h2>
+  <article class="pub">
+    <img src="/images/publications/routing-thesis.jpg" alt="" loading="lazy">
+    <div>
+      <span class="pub__title">Unsupervised Routing Strategies for Conditional Deep Neural Networks</span>
+      <span class="pub__authors"><strong>Tuna Han Salih Meral</strong></span>
+      <span class="pub__meta"><span class="venue">M.S. Thesis, Bogazici University 2022</span> <span class="pub__links"></span></span><p class="pub__desc">Master's thesis on routing strategies for conditional deep neural networks.</p>
+    </div>
+  </article>
+<h2>2020</h2>
+  <article class="pub">
+    <img src="/images/publications/burst.jpg" alt="" loading="lazy">
+    <div>
+      <span class="pub__title">BURST: Software and Simulation Solutions of an Autonomous Vehicle</span>
+      <span class="pub__authors">Fatih Kose, Ibrahim Ozcan, Melih Dal, Metehan Yildirim, Kadir Turksoy, Kerem Zaman, <strong>Tuna Han Salih Meral</strong>, Sinan Oncu</span>
+      <span class="pub__meta"><span class="venue">SIU 2020</span> <span class="pub__links"></span></span><p class="pub__desc">Software and simulation framework contributions for autonomous vehicle development.</p>
+    </div>
+  </article>
+<h2>2018</h2>
+  <article class="pub">
+    <img src="/images/publications/privacy-intersection.jpg" alt="" loading="lazy">
+    <div>
+      <span class="pub__title">Privacy-Preserving Intersection Management for Autonomous Vehicles</span>
+      <span class="pub__authors">Nadin Kokciyan, Mustafa Erdogan, <strong>Tuna Han Salih Meral</strong>, Pinar Yolum</span>
+      <span class="pub__meta"><span class="venue">International Workshop on Agents in Traffic and Transportation 2018</span> <span class="pub__links"></span></span><p class="pub__desc">Approaches for privacy-aware autonomous vehicle coordination at intersections.</p>
+    </div>
+  </article>
 
 <script>
   function toggleCitation(id, btn) {
@@ -474,15 +287,9 @@
   }
 </script>
 
-      </div>
-    </article>
-  </div>
+  </main>
 
-  <div class="footer-wrap">
-    <footer>
-      <span>&copy; 2026 Tuna Meral.</span>
-    </footer>
-  </div>
+  <footer class="site-footer">&copy; 2026 Tuna Meral</footer>
 
 <script src="https://www.w3counter.com/tracker.js?id=135831" async></script>
 </body>
