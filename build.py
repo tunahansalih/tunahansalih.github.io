@@ -216,7 +216,7 @@ def build():
                 shutil.rmtree(dst)
             shutil.copytree(src, dst)
 
-    for single_file in ["CNAME", ".nojekyll", "favicon.ico", "favicon.png"]:
+    for single_file in ["CNAME", ".nojekyll", "favicon.ico", "favicon.png", "cv.pdf"]:
         src = ROOT_DIR / single_file
         dst = SITE_DIR / single_file
         if src.exists():
